@@ -1,15 +1,152 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
-  <meta charset='utf-8'>
-  <meta http-equiv='X-UA-Compatible' content='IE=edge'>
-  <title>Page Title</title>
-  <meta name='viewport' content='width=device-width, initial-scale=1'>
-  <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
-  <script src='main.js'></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사단법인 한국광고연구소 | AI Driven Marketing</title>
+    <style>
+        /* 기본 스타일 설정 (CSS) */
+        :root {
+            --primary-color: #1a237e; /* 신뢰감을 주는 네이비 */
+            --accent-color: #2962ff;  /* 혁신적인 블루 */
+            --text-color: #333;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--text-color);
+        }
+        
+        /* 헤더 섹션 */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        /* 히어로 섹션 (메인 배너) */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            color: white;
+            padding: 160px 20px 100px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        .cta-button {
+            background-color: white;
+            color: var(--accent-color);
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s;
+            display: inline-block;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* 서비스 섹션 */
+        .services {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        .service-card {
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        /* 푸터 */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 80px;
+        }
+    </style>
 </head>
 <body>
-  <h1>Hello Github</h1>
-  <h2>Subtitle</h2>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">KARI AI-LAB</a>
+            </div>
+    </header>
+
+    <section class="hero">
+        <h1>데이터가 이끄는 마케팅의 미래<br>사단법인 한국광고연구소</h1>
+        <p>AI 기술을 활용한 초개인화 마케팅 전략과 데이터 분석 솔루션을 제공합니다.<br>비즈니스 목표 달성을 위한 최적의 ROI를 경험하세요.</p>
+        <a href="mailto:contact@kari.co.kr" class="cta-button">프로젝트 문의하기</a>
+    </section>
+
+    <div class="services">
+        <div class="service-card">
+            <span class="icon">📊</span>
+            <h3>데이터 분석 (Data Analytics)</h3>
+            <p>고객 행동 데이터를 머신러닝으로 분석하여 숨겨진 인사이트를 도출하고 의사결정을 지원합니다.</p>
+        </div>
+        <div class="service-card">
+            <span class="icon">🤖</span>
+            <h3>AI 콘텐츠 생성 (Gen AI)</h3>
+            <p>카피라이팅부터 이미지, 영상 생성까지. 브랜드 톤앤매너에 맞는 고품질 콘텐츠를 자동화합니다.</p>
+        </div>
+        <div class="service-card">
+            <span class="icon">🎯</span>
+            <h3>퍼포먼스 최적화 (Optimization)</h3>
+            <p>실시간 CTR, CPA 모니터링 및 AI 기반의 자동 입찰 전략으로 광고 효율을 극대화합니다.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>사단법인 한국광고연구소 (Korea Advertising Research Institute)</p>
+        <p>© 2025 KARI. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
